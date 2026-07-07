@@ -1,7 +1,0 @@
-# IntelliJ IDEA
-.idea/
-*.iml
-*.iws
-
-# Maven compilados y build
-target/
